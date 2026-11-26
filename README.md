@@ -6,8 +6,10 @@ Python w wersji 3.13
 Git
 
 ## Sklonowanie repozytorium
-git clone https://github.com/Tomin03/autonomous_driving2.git
 
+```
+git clone https://github.com/Tomin03/autonomous_driving2.git
+```
 ## Uruchomienie
 
 ```
