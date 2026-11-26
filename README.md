@@ -5,8 +5,8 @@ Python w wersji 3.13
 
 Git
 
-## Uruchomienie lokalnie
-git clone 
+## Sklonowanie repozytorium
+git clone https://github.com/Tomin03/autonomous_driving2.git
 
 ## Uruchomienie
 
